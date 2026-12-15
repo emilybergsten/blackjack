@@ -1,6 +1,17 @@
 # blackjack
 Blackjack game
 
+# TODO
+[ ] Skapa Maven projekt
+[ ] skapa en superklass (participant) som representerar både spelaren och dealern
+[ ] skapa en game klass som representerar spelet och dess regler
+[ ] skapa en kortlek klass som representerar kortleken och dess funktioner
+[ ] skapa en kort klass som representerar ett kort och dess värde
+[ ] Skapa en spelare klass som representerar spelaren och dess funktioner
+[ ] skapa en dealer klass som representerar dealern och dess funktioner
+[ ] Om tid finns, skapa en GUI för spelet
+
+
 # 1. Vår idé är att skapa ett blackjack spel
 Carl, Emily och Felix
 

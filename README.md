@@ -23,10 +23,9 @@ Carl, Emily och Felix
 - Spelaren ska kunna vinna, förlora eller få oavgjort beroende på korten
 - Om spelaren och dealer(n) får samma värde blir spelet oavgjort och spelaren får tillbaka sin insats
 - Om spelaren får blackjack vinner spelaren 1,5 gånger sin insats
-- 
-- 
 
-# 6. Användningsfall/ Use cases
+
+
 
 
 
